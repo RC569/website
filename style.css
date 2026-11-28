@@ -68,7 +68,9 @@ button:active {
     margin-top: .5em
 }
 
-.crunch, .link {
+.crunch, .links a {
+    color: #ae01e0;
+    font-weight: bold;
     animation-name: crunchcolor;
     animation-duration: 3s;
     animation-iteration-count: infinite;
