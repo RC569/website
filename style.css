@@ -53,14 +53,14 @@ button:active {
     margin: 0 auto .5em;
 }
 
-.rc {
+.main {
     border: 1px #4e4e4e solid;
     border-radius: 5px;
     padding: 15px;
     min-height: 15em
 }
 
-.rc .links, .buttons, .monster {
+.main .links, .buttons, .monster {
     text-align: center
 }
 
