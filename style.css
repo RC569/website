@@ -80,9 +80,14 @@ button:active {
     100% {filter: hue-rotate(0deg)}
 }
 
-#tunes {
+#musiccontrol {
     position: fixed;
-    bottom: 0
+    bottom: 0;
+    cursor: pointer
+}
+
+#tunes {
+    display: none;
 }
 
 /* backlog.html */

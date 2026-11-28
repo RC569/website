@@ -26,17 +26,35 @@
             <p>I'm a cat, check out my things belowwwwww.</p>
             <div class="links">
                 <a href="#"><img class="link" src="/resources/buttons/youtube.png" /></a><br>
+                <a href="#"><img class="link" src="/resources/buttons/steam.png" /></a><br>
                 <a href="#"><img class="link" src="/resources/buttons/lastfm.png" /></a><br>
-                <a href="#"><img class="link" src="/resources/buttons/koito.png" /></a>
+                <a href="#"><img class="link" src="/resources/buttons/koito.png" /></a><br>
+                <a href="#"><img class="link" src="/resources/buttons/rym.png" /></a><br>
+                <a href="#"><img class="link" src="/resources/buttons/aoty.png" /></a>
             </div>
         </div>
         <div class="buttons">
             <a href="#"><img src="/resources/88x31/RC_88x31.png"/></a>
             <a href="https://corru.observer/"><img src="/resources/88x31/corruobserver8831.gif"/></a>
         </div>
+        <a id="musiccontrol" onclick="playpause()">play tunes</a>
         <audio controls loop id="tunes">
             <source src="/resources/tunes/AloneInTheTown.opus">
         </audio>
     </div>
+    <script>
+        mc = document.querySelector("#musiccontrol");
+        a = document.querySelector("#tunes");
+        function playpause() {
+            if (a.paused) {
+                a.play();
+                mc.innerHTML = "pause tunes";
+            } else {
+                a.pause();
+                mc.innerHTML = "play tunes";
+            }
+
+        }
+    </script>
 </body>
 </html>
