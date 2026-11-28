@@ -37,7 +37,7 @@ button:active {
     margin: 10vh auto 2em
 }
 
-.monster img, #rc img {
+.monster img, #rc img, #buttons img {
     display: grid;
     margin: 0 auto
 }
@@ -62,8 +62,12 @@ button:active {
     margin-bottom: .5em
 }
 
+#buttons {
+    margin-top: 4em
+}
+
 #tunes {
-    position: absolute;
+    position: fixed;
     bottom: 0
 }
 
