@@ -12,38 +12,32 @@
 </head>
 
 <body>
-    <!--
-        I have to keep them happy or they will be upset with me :(
-        The monster requested a home so this is what I created for them
-    -->
-    <div class="monster">
-        <img src="/resources/nom.jpg" />
-        <img class="crunch" src="/resources/crunch.png" />
+    <div class="content">
+        <!--
+            I have to keep them happy or they will be upset with me :(
+            The monster requested a home so this is what I created for them
+        -->
+        <div class="monster">
+            <img src="/resources/nom.jpg" /><br>
+            <img class="crunch" src="/resources/crunch.png" />
+        </div>
+        <div class="rc">
+            <h1>Hi</h1>
+            <span>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec sit amet erat tempus, lacinia libero ac, vulputate orci. Aliquam tincidunt erat a est euismod ullamcorper. Pellentesque facilisis ante ante, ac malesuada lacus luctus non. Maecenas vel diam et turpis lobortis tincidunt vitae id dui. Donec accumsan lobortis ante quis tristique. Pellentesque vehicula nunc vitae lorem venenatis gravida. Quisque dictum neque in lorem porttitor pulvinar. Cras tincidunt massa quis nunc laoreet, a blandit ipsum mattis. Vestibulum ultricies tellus a erat dignissim sagittis id nec elit. Nulla nibh tortor, tincidunt ut rhoncus id, maximus accumsan lectus. Pellentesque pretium mauris a sapien molestie vehicula. Donec ut lectus finibus, blandit lacus eget, dictum tellus. Nunc facilisis nibh nec odio euismod euismod. Ut at dignissim risus. Integer posuere magna justo, a porta leo lobortis at. Curabitur commodo pretium fringilla.</span>
+            <span>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec sit amet erat tempus, lacinia libero ac, vulputate orci. Aliquam tincidunt erat a est euismod ullamcorper. Pellentesque facilisis ante ante, ac malesuada lacus luctus non. Maecenas vel diam et turpis lobortis tincidunt vitae id dui. Donec accumsan lobortis ante quis tristique. Pellentesque vehicula nunc vitae lorem venenatis gravida. Quisque dictum neque in lorem porttitor pulvinar. Cras tincidunt massa quis nunc laoreet, a blandit ipsum mattis. Vestibulum ultricies tellus a erat dignissim sagittis id nec elit. Nulla nibh tortor, tincidunt ut rhoncus id, maximus accumsan lectus. Pellentesque pretium mauris a sapien molestie vehicula. Donec ut lectus finibus, blandit lacus eget, dictum tellus. Nunc facilisis nibh nec odio euismod euismod. Ut at dignissim risus. Integer posuere magna justo, a porta leo lobortis at. Curabitur commodo pretium fringilla.</span>
+        <div class="links">
+            <a href="#"><img class="link" src="/resources/buttons/youtube.png" /></a><br>
+            <a href="#"><img class="link" src="/resources/buttons/lastfm.png" /></a><br>
+            <a href="#"><img class="link" src="/resources/buttons/koito.png" /></a>
+        </div>
+        </div>
+        <div class="buttons">
+            <a href="#"><img src="/resources/88x31/RC_88x31.png"/></a>
+            <a href="https://corru.observer/"><img src="/resources/88x31/corruobserver8831.gif"/></a>
+        </div>
+        <audio controls loop id="tunes">
+            <source src="/resources/tunes/AloneInTheTown.opus">
+        </audio>
     </div>
-
-    <div id="rc">
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi mollis ut lectus non imperdiet. Maecenas imperdiet tempus tortor vel hendrerit. Duis a euismod mi. Nam volutpat ac diam sed interdum. Fusce ultricies pellentesque magna, vitae malesuada augue. Nullam non imperdiet elit.</p>
-        <a href="#"><img class="link" src="/resources/buttons/youtube.png" /></a>
-        <a href="#"><img class="link" src="/resources/buttons/lastfm.png" /></a>
-        <a href="#"><img class="link" src="/resources/buttons/koito.png" /></a>
-    </div>
-
-    <div id="buttons">
-        <a href="https://https://corru.observer/"><img src="/resources/88x31/corruobserver8831.gif" /></a>
-    </div>
-
-    <audio controls loop id="tunes">
-        <source src="/resources/tunes/AloneInTheTown.opus">
-    </audio>
-
-    <script>
-        var audio = document.getElementById("tunes")
-        audio.volume = 0.5;
-        audio.addEventListener("canplaythrough", () => {
-            audio.play().catch(e => {
-                window.addEventListener('click', () => {audio.play()}, {once: true})
-            })
-        });
-    </script>
 </body>
 </html>
