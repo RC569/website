@@ -42,6 +42,10 @@ button:active {
     border: #5B5B5B inset 2px
 }
 
+.topimg {
+    border-radius: 5px
+}
+
 /* index.html */
 
 .content {
