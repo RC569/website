@@ -89,7 +89,8 @@ button:active {
 #musiccontrol {
     position: fixed;
     bottom: 0;
-    cursor: pointer
+    cursor: pointer;
+    user-select: none
 }
 
 #tunes {
