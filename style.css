@@ -60,11 +60,11 @@ button:active {
     min-height: 15em
 }
 
-.main .links, .buttons, .monster {
+.main .links, .sitebuttons, .monster {
     text-align: center
 }
 
-.buttons {
+.sitebuttons {
     margin-top: .5em
 }
 
