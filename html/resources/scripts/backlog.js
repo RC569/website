@@ -6,7 +6,7 @@ tablediv = document.getElementById('backlog');
 var datasource = localStorage.getItem("datasource");
 sourceButton = document.querySelector(".sourceButton")
 
-serverbl = "/resources/backlog.md"
+serverbl = "/backlog/data.md"
 githubbl = "https://raw.githubusercontent.com/RC569/backlog/main/backlog.md"
 
 function get_datasource() {

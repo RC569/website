@@ -2,4 +2,4 @@
 
 URL=https://raw.githubusercontent.com/RC569/backlog/main/backlog.md
 
-curl -o ./resources/backlog.md $URL
+curl -o ./html/backlog/data.md $URL
