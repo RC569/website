@@ -15,7 +15,7 @@ body {
 a {color: var(--link-color)}
 a:hover {color: var(--link-color-hover)}
 
-span {
+.main span {
     display: block;
     margin-bottom: .5em
 }
