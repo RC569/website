@@ -45,7 +45,7 @@ async function get_backlog() {
     try {
         const r = await fetch(datasource);
         if (!r.ok) {
-            if (r.status === 404) return backlogdata = `${datasource} replied with status code 404. if this is ${serverbl}, it might not be on the server.`
+            if (r.status === 404) return backlogdata = `${datasource} replied with status code 404. if this is ${serverbl}, it might not be on the server. If it's on the server, click <a style="cursor:pointer;" onclick="localStorage.removeItem('datasource')">here</a> to reset your local storage, then refresh the page with CTRL + F5`
             throw new Error(`status: ${r.status}`);
         }
         backlogdata = await r.text();
