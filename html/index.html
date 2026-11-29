@@ -46,8 +46,11 @@
                 a.pause();
                 mc.innerHTML = "play tunes";
             }
-
         }
+        mc.addEventListener('contextmenu', function(ev) {
+            ev.preventDefault();
+            a.style.display = "block";
+        }, false);
     </script>
 </body>
 </html>
