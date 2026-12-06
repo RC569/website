@@ -1,3 +1,22 @@
+/*
+
+. * ˚ ✦ ˚ * . . * ˚ ✦ ˚ * . . * ˚ ✦ ˚ * . . * ˚ ✦ ˚ * .
+
+::::::::::::   ...         :::::::-.      ...
+;;;;;;;;''''.;;;;;;;.       ;;,   `';, .;;;;;;;.
+     [[    ,[[     \[[,     `[[     [[,[[     \[[,
+     $$    $$$,     $$$ cccc $$,    $$$$$,     $$$
+     88,   "888,_ _,88P      888_,o8P'"888,_ _,88P
+     MMM     "YMMMMMP"       MMMMP"`    "YMMMMMP"
+
+. * ˚ ✦ ˚ * . . * ˚ ✦ ˚ * . . * ˚ ✦ ˚ * . . * ˚ ✦ ˚ * .
+
+- remove ai slop code
+- make backlog/data.md be json instead
+
+*/
+
+
 let bltable;
 let tbody; // for ai slop code
 let originalRows; // for ai slop code
