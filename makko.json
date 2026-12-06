@@ -12,14 +12,11 @@
 	},
 	"feeds": {
 		"html": "index.html",
-		"atom": "feed.atom",
+		"atom": null,
 		"rss": "feed.rss",
-		"json": "feed.json"
+		"json": null
 	},
 	"custom": {
-		"hey1": "You can add anything here, then reference it in your templates",
-		"hey2": "or markdown files like this: {{custom.hey1}}, {{custom.hey2}}",
-		"note": "Any JSON input through STDIN will be overlaid on top of this.",
 		"soulseekuser": "rckitkat",
 		"button-makko": {
 			"url": "https://makko.starlightnet.work",
@@ -44,7 +41,7 @@
 		"on_modify": null
 	},
 	"hashes": {
-		"K_XFO0fWV-k": "1MHbd0XR43I",
-		"S1EIA2NYk4E": "YyRexlJO3Co"
+		"K_XFO0fWV-k": "oQQoUKuR4lM",
+		"S1EIA2NYk4E": "DxVbSyTTWZg"
 	}
 }
