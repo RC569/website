@@ -1,0 +1,50 @@
+{
+	"$schema": "https://makko.starlightnet.work/schema.json",
+	"title": "Round cat monster",
+	"description": "nom",
+	"url": "https://roundcat.monster",
+	"paths": {
+		"symlinks_enabled": false,
+		"cleanup_mode": "none",
+		"source": "stuff/",
+		"templates": "templates/",
+		"output": "web/"
+	},
+	"feeds": {
+		"html": "index.html",
+		"atom": "feed.atom",
+		"rss": "feed.rss",
+		"json": "feed.json"
+	},
+	"custom": {
+		"hey1": "You can add anything here, then reference it in your templates",
+		"hey2": "or markdown files like this: {{custom.hey1}}, {{custom.hey2}}",
+		"note": "Any JSON input through STDIN will be overlaid on top of this.",
+		"soulseekuser": "rckitkat",
+		"button-makko": {
+			"url": "https://makko.starlightnet.work",
+			"img": "/resources/88x31/makkosite.webp",
+			"hover": "Static site generator"
+		},
+		"button-corru": {
+			"url": "https://corru.observer",
+			"img": "/resources/88x31/corruobserver8831.gif",
+			"hover": "Don't visit if your time is valuable"
+		},
+		"button-copyparty": {
+			"url": "https://copyparty.eu",
+			"img": "/resources/88x31/copyparty8831.png",
+			"hover": "Good file server"
+		}
+	},
+	"callbacks": {
+		"on_change": null,
+		"on_create": null,
+		"on_delete": null,
+		"on_modify": null
+	},
+	"hashes": {
+		"K_XFO0fWV-k": "1MHbd0XR43I",
+		"S1EIA2NYk4E": "YyRexlJO3Co"
+	}
+}

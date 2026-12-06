@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <title>{{website.title}}</title>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <meta content="round cat monster" property="og:title" />
+        <meta content="{{website.description}}" property="og:description" />
+        <meta content="{{website.url}}/resources/nom.jpg" property="og:image" />
+
+        <link rel="alternate" type="application/atom+xml" href="{{website.feeds.atom}}"/>
+        <link rel="alternate" type="application/feed+json" href="{{website.feeds.json}}"/>
+        <link rel="alternate" type="application/rss+xml" href="{{website.feeds.rss}}"/>
+
+        <link rel="icon" type="image/gif" href="/resources/favicon.gif" sizes="20x20">
+        <link rel="stylesheet" href="/styles.css" />
+    </head>
+    <body>
+        <div class="monster" style="text-align: center">
+            <img onclick="ouch()" src="/resources/nom.jpg" /><br>
+            <img class="crunch" src="/resources/crunch.png" />
+        </div>
+        <section class="main">
+            <h1>About the monster</h1>
+            <p>The monster above this box thing asked for a home, this website is their home.</p>
+            <h2>About me</h2>
+            <p>This is also my home, here are my things.</p>
+            <div class="links">
+                <a href="/backlog" title="A big list of music I will never listen to"><img class="link" alt="Music Backlog" src="/resources/buttons/backlog.png"></a><br>
+                <a href="https://koito.roundcat.monster/" title="Last.fm but (more) vibe coded"><img class="link" alt="Koito" src="/resources/buttons/koito.png"></a><br>
+                <a href="/soulseek" title="Download music nobody cares about"><img class="link" alt="Soulseek" src="/resources/buttons/soulseek.png"></a>
+            </div>
+
+            <!-- Might remove this posts thing. Nothing really to do with this -->
+            <h3>posts</h3>
+            {{#posts}}
+            <article class="post">
+                <h3 class="title">
+                    <a href="/{{url}}">{{title}}</a>
+                </h3>
+
+                <div class="post-info" style="overflow: auto">
+                    <div class="tags" style="float: left">
+                        {{#tags}}
+                        <p class="tag {{.}}">{{.}}</p>
+                        {{/tags}}
+                    </div>
+
+                    {{#created}}
+                    <p class="creation-date" style="float: right">
+                        {{day}}/{{month}}/{{year}} {{hour}}:{{minute}}
+                    </p>
+                    {{/created}}
+                </div>
+            </article>
+            {{/posts}}
+        </section>
+        <div class="sitebuttons">
+            <a href="{{custom.button-makko.url}}" title="{{custom.button-makko.hover}}"><img src="{{custom.button-makko.img}}"/></a>
+            <a href="{{custom.button-corru.url}}" title="{{custom.button-corru.hover}}"><img src="{{custom.button-corru.img}}"/></a>
+            <a href="{{custom.button-copyparty.url}}" title="{{custom.button-copyparty.hover}}"><img src="{{custom.button-copyparty.img}}"/></a>
+        </div>
+
+        <a id="musiccontrol" onclick="playpause()">play tunes</a>
+        <audio controls loop id="tunes"><source src="/resources/tunes/AloneInTheTown.opus"></audio>
+        <audio id="chomp" controls style="display:none"><source src="/resources/chomp.wav"></audio>
+
+        <script>
+            mc = document.querySelector("#musiccontrol");
+            a = document.querySelector("#tunes");
+            function playpause() {
+                if (a.paused) {
+                    a.play();
+                    mc.innerHTML = "pause tunes";
+                } else {
+                    a.pause();
+                    mc.innerHTML = "play tunes";
+                }
+            }
+            mc.addEventListener('contextmenu', function(ev) {
+                ev.preventDefault();
+                a.style.display = "block";
+            }, false);
+
+            function ouch() {
+                var chomp = document.querySelector("#chomp");
+                chomp.currentTime = 0;
+                chomp.play();
+            }
+        </script>
+    </body>
+</html>

@@ -1,0 +1,239 @@
+/* We tell the browser to use a dark color scheme if the user has their system in dark mode */
+:root {
+    color-scheme: light dark;
+}
+
+body {
+    /* We make sure the page will always be centered and adapt well to mobile screens */
+    max-width: 950px;
+    margin: auto;
+    padding: 40px;
+    font-size: 1.1em;
+    background-color: light-dark(#fff, rgb(17, 17, 17));
+
+    font-family:
+        "Adwaita Sans",
+        "Inter",
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        Oxygen,
+        Cantarell,
+        "Open Sans",
+        "Helvetica Neue",
+        sans-serif;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+hr {
+    margin: 10px 0px;
+    border: none;
+    outline: none;
+    width: 100%;
+    border-bottom: 1px dashed black;
+}
+
+a,
+a:visited {
+    color: light-dark(mediumvioletred, hotpink);
+}
+
+mark {
+    background-color: light-dark(lightpink, hotpink);
+    color: black;
+}
+
+/* Make every header, that is not directly followed by another header, have a
+   padding */
+h1:not(:first-child),
+h2:not(:first-child),
+h3:not(:first-child),
+h4:not(:first-child),
+h5:not(:first-child) {
+    padding-top: 30px;
+}
+
+ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+code {
+    font-family:
+        ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, Consolas,
+        "DejaVu Sans Mono", monospace;
+    font-size: 0.9em;
+}
+
+:not(pre) > code {
+    padding: 2px 4px;
+}
+
+pre:has(code) {
+    border: 1px solid rgba(0, 0, 0, 0.4);
+    background-color: rgba(0, 0, 0, 0.1);
+
+    padding: 12px;
+    color: black;
+    overflow-x: scroll;
+}
+
+article {
+    border: 1px solid rgba(0, 0, 0, 0.4);
+    background-color: rgba(0, 0, 0, 0.1);
+
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+table {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border-collapse: collapse;
+    overflow: hidden;
+}
+
+th,
+td {
+    border: 1px solid rgba(0, 0, 0, 0.4);
+    background-color: rgba(0, 0, 0, 0.1);
+    padding: 8px;
+}
+
+.post-info {
+    font-family: "Adwaita Mono", monospace;
+    opacity: 0.8;
+}
+
+.tag {
+    border: 1px solid black;
+
+    background-color: white;
+    color: black;
+
+    width: min-content;
+    padding: 1px 6px;
+}
+
+.creation-date {
+    padding: 1px 6px;
+}
+
+.tag::before {
+    content: "#";
+    opacity: 0.6;
+    margin-right: 5px;
+}
+
+/* If the system is in dark mode, then we'll  adjust the site's colors for it */
+@media (prefers-color-scheme: dark) {
+    :not(pre) > code {
+        color: white;
+        background-color: rgba(0, 0, 0, 0.8);
+    }
+
+    pre:has(code),
+    article,
+    th,
+    td {
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        background-color: rgba(0, 0, 0, 0.4);
+        color: white;
+    }
+}
+
+.admonition {
+	
+	background-color: hsla(var(--tint), 50%, 50%, 40%);
+	border-left: 4px solid hsla(var(--tint), 50%, 50%, 100%);
+	padding-left: 4px;
+
+	/* different types of admonition*/
+	&.caution {
+		--tint: 0;
+	}
+	&.important {
+		--tint: 270;
+	}
+	&.tip {
+		--tint: 119;
+	}
+	&.warning {
+		--tint: 55;
+	}
+	&.note {
+		--tint: 205;
+	}
+}
+
+/* "Hover to reveal" type spoilers. */
+span.spoiler {
+	background-color: grey;
+	color: grey;
+	&:hover {
+		color: inherit;
+		background-color: inherit;
+	}
+}
+
+ul {
+    padding-left: 2em
+}
+
+.main {
+	border: 1px #4e4e4e solid;
+	border-radius: 5px;
+	padding: 15px;
+	min-height: 15em
+}
+
+.links, .sitebuttons {
+    text-align: center
+}
+
+.links img {
+    margin-top: .5em
+}
+
+.crunch, .links a {
+    color: #ae01e0;
+    font-weight: bold;
+    animation-name: crunchcolor;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes crunchcolor {
+    0% {filter: hue-rotate(0deg)}
+    50% {filter: hue-rotate(20deg)}
+    100% {filter: hue-rotate(0deg)}
+}
+
+#musiccontrol {
+    font-size: 0.8em;
+    cursor: pointer;
+    user-select: none
+}
+
+#tunes {
+    display: none;
+}
