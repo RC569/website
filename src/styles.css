@@ -273,6 +273,18 @@ ul {
     background-color: #171818
 }
 
+.backlogcontent button {
+    font-size: 1.2em;
+    padding: .2em;
+    background-color: #414141;
+    border: unset;
+    border-radius: 3px
+}
+
+.backlogcontent button:active {
+    background-color: #303030;
+}
+
 .backlogcontent .editButton {
     float: right;
     margin: unset;
