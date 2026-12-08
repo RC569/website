@@ -11,15 +11,13 @@
 
 . * ˚ ✦ ˚ * . . * ˚ ✦ ˚ * . . * ˚ ✦ ˚ * . . * ˚ ✦ ˚ * .
 
-- remove ai slop code
+- add sort by length function
 - make backlog/data.md be json instead
 
 */
 
 
 let bltable;
-let tbody; // for ai slop code
-let originalRows; // for ai slop code
 
 tablediv = document.getElementById('backlog');
 var datasource = localStorage.getItem("datasource");
@@ -82,10 +80,6 @@ async function make_table() {
     tablediv.innerHTML = marked.parse(backlogdata);
 
     bltable = tablediv.querySelector("table")
-    tbody = document.querySelector("tbody"); // for ai slop code
-    originalRows = Array.from(tbody.rows); // for ai slop code
-
-    get_full_playtime(); // for ai slop code
 }
 
 // make backlog table :)
@@ -111,81 +105,5 @@ function changeFontSize(how) {
     if (how === "decrease") {
         newFontSize = Number(bltable.style.fontSize.replace("px", ""))-1+"px";
         bltable.style.fontSize=newFontSize;
-    }
-}
-
-// Everything below this comment is AI slop. :(
-// saving this link here for when i'm in the mood to unsloppify this https://stackoverflow.com/questions/9640266/convert-hhmmss-string-to-seconds-only-in-javascript
-
-function get_full_playtime() {
-    const rows = bltable.querySelectorAll("tr");
-    let totalSeconds = 0;
-
-    rows.forEach(row => {
-        const cells = row.querySelectorAll("td");
-        if (cells.length < 4) return;
-
-        const lengthText = cells[3].textContent.trim();
-
-        const match = lengthText.match(/^(\d+):(\d{2}):(\d{2})$/);
-        if (!match) return;
-
-        const [, h, m, s] = match.map(Number);
-        totalSeconds += h * 3600 + m * 60 + s;
-    });
-
-    const hours = Math.floor(totalSeconds / 3600);
-    const minutes = Math.floor((totalSeconds % 3600) / 60);
-    const seconds = totalSeconds % 60;
-
-    const totalLength =
-        `${String(hours).padStart(2, "0")}:` +
-        `${String(minutes).padStart(2, "0")}:` +
-        `${String(seconds).padStart(2, "0")}`;
-
-    lengthtxt = document.querySelector('.totallength')
-    lengthtxt.innerHTML = totalLength
-}
-
-let sortMode = "initial"; // "initial" "longToShort" "shortToLong"
-
-function timeToSeconds(str) {
-    const [h, m, s] = str.trim().split(":").map(Number);
-    return h * 3600 + m * 60 + s;
-}
-
-function sortTableByLength() {
-    sortMode =
-        sortMode === "initial" ? "longToShort" :
-        sortMode === "longToShort" ? "shortToLong" :
-        "initial";
-
-    console.log("Sort mode:", sortMode);
-
-
-    const rows = Array.from(tbody.rows);
-
-    switch (sortMode) {
-        case "initial":
-            originalRows.forEach(row => tbody.appendChild(row));
-            break;
-
-        case "longToShort":
-            rows
-                .sort((a, b) =>
-                    timeToSeconds(b.cells[3].textContent) -
-                    timeToSeconds(a.cells[3].textContent)
-                )
-                .forEach(row => tbody.appendChild(row));
-            break;
-
-        case "shortToLong":
-            rows
-                .sort((a, b) =>
-                    timeToSeconds(a.cells[3].textContent) -
-                    timeToSeconds(b.cells[3].textContent)
-        )
-        .forEach(row => tbody.appendChild(row));
-        break;
     }
 }
