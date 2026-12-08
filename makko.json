@@ -40,8 +40,5 @@
 		"on_delete": null,
 		"on_modify": null
 	},
-	"hashes": {
-		"K_XFO0fWV-k": "PardZY1oq7I",
-		"S1EIA2NYk4E": "pSRHL0APcds"
-	}
+	"hashes": "hashes.json"
 }
