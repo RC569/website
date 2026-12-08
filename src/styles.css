@@ -204,6 +204,10 @@ ul {
 	min-height: 15em
 }
 
+.monster img {
+    max-width: 100%
+}
+
 .links, .sitebuttons {
     text-align: center
 }
@@ -279,3 +283,10 @@ ul {
 .backlogcontent .length {font-size: 1.5em;}
 .backlogcontent .totallength {color: #00da41;}
 
+
+@media screen and (max-width: 480px) {
+    .main {
+        border: unset;
+        padding: unset;
+        min-height: unset;
+    }
