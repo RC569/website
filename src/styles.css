@@ -291,9 +291,6 @@ ul {
     display: none
 }
 
-.backlogcontent .length {font-size: 1.5em;}
-.backlogcontent .totallength {color: #00da41;}
-
 @media screen and (max-width: 480px) {
     .main {
         border: unset;

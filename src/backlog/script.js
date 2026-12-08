@@ -11,12 +11,11 @@
 
 . * ˚ ✦ ˚ * . . * ˚ ✦ ˚ * . . * ˚ ✦ ˚ * . . * ˚ ✦ ˚ * .
 
+- add total length calculation
 - add sort by length function
-- make backlog/data.md be json instead
+- make backlog/data.md be json instead, also switch the length to be in seconds and date added to use epoch timestamps
 
 */
-
-
 let bltable;
 
 tablediv = document.getElementById('backlog');
