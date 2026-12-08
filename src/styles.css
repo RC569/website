@@ -248,11 +248,10 @@ ul {
 
 #backlog table {
     font-size: 0.9em;
-    margin-top: 1em;
+    max-width: 100%;
     margin-left: auto;
     margin-right: auto;
     border-collapse: collapse;
-    display:block;
     overflow-x: scroll
 }
 
