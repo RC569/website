@@ -6,8 +6,10 @@ author: rc
 visibility: public
 created: 2026-12-06T19:23:29+00:00
 ---
-Hello I am rc
+Hello
 
 This website exists because I needed HTTPS for a [koito](https://koito.io) instance, and I didn't want to do a strange hacky workaround to do it without a domain
 
-That's it really................................................................
+I decided to use this as a home for the monster since it wanted one.
+
+Perhaps i will use this for some other stuff or put some ramblings up.
